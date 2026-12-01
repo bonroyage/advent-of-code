@@ -4,7 +4,7 @@ use App\Solver\Day;
 use App\Solver\SampleAnswer;
 use App\Utilities\Coordinate;
 use App\Utilities\Direction;
-use Ds\PriorityQueue;
+use App\Utilities\PriorityQueue;
 use Illuminate\Support\Collection;
 use MMXXIV\Day12\Garden;
 use MMXXIV\Day12\PerimeterCoordinate;

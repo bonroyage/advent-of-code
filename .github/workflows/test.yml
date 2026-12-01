@@ -13,7 +13,11 @@ jobs:
       - name: Install PHP versions
         uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.4
+          php-version: 8.5
+          extensions: ds, gmp
+
+      - name: Verify ext-ds
+        run: php -r 'class_exists("Ds\\Heap") || exit(1); echo "ds ", phpversion("ds"), PHP_EOL;'
 
       - name: Install Dependencies
         run: composer install -q --no-ansi --no-interaction --no-scripts --no-progress --prefer-dist

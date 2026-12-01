@@ -22,7 +22,8 @@
       "MMXXII\\": "editions/2022/",
       "MMXXIII\\": "editions/2023/",
       "MMXXIV\\": "editions/2024/",
-      "MMXXV\\": "editions/2025/"
+      "MMXXV\\": "editions/2025/",
+      "MMXXVI\\": "editions/2026/"
     }
   },
   "autoload-dev": {

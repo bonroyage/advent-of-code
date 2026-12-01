@@ -3,8 +3,8 @@
 namespace App\Utilities\AStar;
 
 use App\Utilities\Coordinate;
+use App\Utilities\PriorityQueue;
 use Closure;
-use Ds\PriorityQueue;
 
 readonly class AStar
 {
