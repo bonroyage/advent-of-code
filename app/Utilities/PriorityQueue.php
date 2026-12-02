@@ -17,7 +17,7 @@ class PriorityQueue
 
     public function __construct()
     {
-        $this->heap = new Heap([], fn (array $a, array $b) => [$a[0], $b[1]] <=> [$b[0], $a[1]]);
+        $this->heap = new Heap([], fn(array $a, array $b) => [$a[0], $b[1]] <=> [$b[0], $a[1]]);
     }
 
     /**

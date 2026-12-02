@@ -1,6 +1,5 @@
 <?php
 
-use App\Exceptions\IncompleteException;
 use App\Solver\Day;
 use App\Solver\SampleAnswer;
 use Illuminate\Support\Collection;
